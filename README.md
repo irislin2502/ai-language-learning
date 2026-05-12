@@ -22,22 +22,22 @@ A production-ready language learning backend built with **FastAPI**, featuring A
 ```
 lang-learn-backend/
 ├── app/
-│   ├── api/v1/
-│   │   ├── auth/          # JWT authentication (bcrypt + jose)
-│   │   ├── vocab/         # Vocabulary CRUD + SRS review queue
-│   │   ├── courses/       # Course & lesson management
-│   │   ├── practice/      # TTS synthesis + Whisper pronunciation scoring
-│   │   ├── progress/      # Dashboard, calendar, streak tracking
-│   │   ├── gamification/  # XP, levels, achievements, daily check-in
-│   │   ├── sentences/     # Sentence-level SRS practice
-│   │   └── conversation/  # LLM-powered dialogue practice
-│   ├── models/            # SQLAlchemy ORM models
-│   ├── schemas/           # Pydantic request/response schemas
-│   ├── services/          # Business logic layer
-│   └── core/              # Config, DB, security utils
-├── tests/                 # 114 pytest tests (unit + integration)
-├── scripts/               # Seed data & migration scripts
-└── run.py                 # Dev server entry point
+│   ├── api/
+│   │   ├── auth.py          # JWT authentication (bcrypt + jose)
+│   │   ├── vocab.py         # Vocabulary CRUD + SRS review queue
+│   │   ├── lessons.py       # Course & lesson management
+│   │   ├── practice.py      # TTS synthesis + Whisper pronunciation scoring
+│   │   ├── progress.py      # Dashboard, calendar, streak tracking
+│   │   ├── gamification.py  # XP, levels, achievements, daily check-in
+│   │   ├── sentences.py     # Sentence-level SRS practice
+│   │   ├── exam.py          # Exam prep (TOEIC / JLPT / TOPIK)
+│   │   └── conversation.py  # LLM-powered dialogue practice
+│   ├── models/              # SQLAlchemy ORM models
+│   ├── services/            # Business logic (SRS, TTS, ASR, seed)
+│   └── main.py              # FastAPI app entry point
+├── tests/                   # 116 pytest tests (unit + integration)
+├── scripts/                 # Seed data & migration scripts
+└── run.py                   # Dev server entry point
 ```
 
 ---
@@ -49,7 +49,7 @@ lang-learn-backend/
 - **[Edge TTS](https://github.com/rany2/edge-tts)** — Speech synthesis (Jenny / Nanami / SunHi)
 - **SM-2 Algorithm** — Leitner-style spaced repetition scheduling
 - **JWT** — Stateless authentication (python-jose + bcrypt)
-- **pytest** — 114 test cases covering all core endpoints
+- **pytest** — 116 test cases covering all core endpoints
 
 ---
 
@@ -92,8 +92,8 @@ Full API docs available at `/docs` (Swagger UI) when the server is running.
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/irislin2502/lang-learn.git
-cd lang-learn/backend
+git clone https://github.com/irislin2502/ai-language-learning.git
+cd ai-language-learning
 
 # Create virtual environment
 python3 -m venv venv
@@ -102,7 +102,7 @@ pip install -r requirements.txt
 
 # Configure environment
 cp .env.example .env
-# Edit .env: set SECRET_KEY, OPENAI_API_KEY (optional for LLM features)
+# Edit .env: set SECRET_KEY, and optionally OPENAI_API_KEY for LLM features
 
 # Run development server
 python run.py
@@ -116,12 +116,11 @@ python run.py
 
 ```bash
 pytest tests/ -v
-# 114 tests — auth, vocab CRUD, SRS logic, TTS, pronunciation scoring, gamification
+# 116 tests — auth, vocab CRUD, SRS logic, TTS, pronunciation scoring, gamification, exam prep
 ```
 
 ---
 
 ## 🔗 Related
 
-- **Frontend**: [lang-learn-frontend](../lang-learn-frontend) — Vue 3 + Vite SPA
-- **Flutter App**: Coming soon — cross-platform mobile version
+- **Flutter App**: [lang-learn-flutter](https://github.com/irislin2502/lang-learn-flutter) — Cross-platform mobile app (Flutter + Riverpod)
