@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+node_modules/
+dist/
+.env
+audio_cache/
+*.so
+*.log
+.DS_Store

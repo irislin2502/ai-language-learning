@@ -1,0 +1,255 @@
+[
+  {
+    "language": "ko",
+    "title": "한국어 입문",
+    "description": "한글과 기본 표현을 배워 봐요",
+    "level": "A1",
+    "order_index": 1,
+    "lessons": [
+      {
+        "title": "한글 자모",
+        "type": "vocab",
+        "order_index": 1,
+        "content": {
+          "note": "한글은 세종대왕이 창제한 표음 문자입니다. 자음 14개, 모음 10개로 구성됩니다.",
+          "consonants": ["ㄱ(g)", "ㄴ(n)", "ㄷ(d)", "ㄹ(r/l)", "ㅁ(m)", "ㅂ(b)", "ㅅ(s)", "ㅇ(ng)", "ㅈ(j)", "ㅎ(h)"],
+          "vowels": ["ㅏ(a)", "ㅓ(eo)", "ㅗ(o)", "ㅜ(u)", "ㅡ(eu)", "ㅣ(i)", "ㅐ(ae)", "ㅔ(e)"],
+          "exercises": [
+            {"type": "match", "items": [["ㄱ", "g"], ["ㄴ", "n"], ["ㅁ", "m"]]}
+          ]
+        }
+      },
+      {
+        "title": "기본 인사",
+        "type": "vocab",
+        "order_index": 2,
+        "content": {
+          "words": ["안녕하세요", "감사합니다", "죄송합니다", "괜찮아요", "잘 부탁드립니다"],
+          "meanings": ["Hello", "Thank you", "I'm sorry", "It's okay", "Nice to meet you / Please take care of me"],
+          "note": "한국어 인사는 상황에 따라 다양하게 사용됩니다.",
+          "exercises": [
+            {"type": "fill", "question": "만나서 반가워요. ___!", "answer": "안녕하세요"}
+          ]
+        }
+      },
+      {
+        "title": "자기소개",
+        "type": "grammar",
+        "order_index": 3,
+        "content": {
+          "text": "자기소개 기본 패턴：저는 [이름]이에요/예요.",
+          "examples": [
+            "저는 김민준이에요. (My name is Kim Minjun.)",
+            "저는 학생이에요. (I am a student.)",
+            "저는 한국 사람이에요. (I am Korean.)"
+          ],
+          "exercises": [
+            {"type": "fill", "question": "저___ 학생이에요.", "answer": "는"}
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "language": "ko",
+    "title": "일상 한국어",
+    "description": "일상에서 자주 쓰는 표현을 배워요",
+    "level": "A1",
+    "order_index": 2,
+    "lessons": [
+      {
+        "title": "숫자와 날짜",
+        "type": "vocab",
+        "order_index": 1,
+        "content": {
+          "pure_korean": ["하나(1)", "둘(2)", "셋(3)", "넷(4)", "다섯(5)", "여섯(6)", "일곱(7)", "여덟(8)", "아홉(9)", "열(10)"],
+          "sino_korean": ["일(1)", "이(2)", "삼(3)", "사(4)", "오(5)", "육(6)", "칠(7)", "팔(8)", "구(9)", "십(10)"],
+          "note": "한국어는 순 우리말(고유어) 숫자와 한자어 숫자 두 체계가 있습니다.",
+          "exercises": [
+            {"type": "match", "items": [["하나", "1"], ["둘", "2"], ["셋", "3"]]}
+          ]
+        }
+      },
+      {
+        "title": "음식 주문",
+        "type": "reading",
+        "order_index": 2,
+        "content": {
+          "text": "손님: 김치찌개 하나 주세요.\n직원: 네, 알겠습니다. 음료는 어떻게 하시겠어요?\n손님: 물 주세요.\n직원: 잠시만요.",
+          "vocabulary": ["김치찌개", "주세요", "음료", "잠시만요"],
+          "comprehension": [
+            {"q": "손님은 무엇을 주문했어요?", "a": "김치찌개를 주문했어요."}
+          ]
+        }
+      },
+      {
+        "title": "현재형 동사",
+        "type": "grammar",
+        "order_index": 3,
+        "content": {
+          "text": "한국어 현재형：동사 어간 + 아요/어요",
+          "examples": [
+            "먹다 → 먹어요 (eat)",
+            "가다 → 가요 (go)",
+            "오다 → 와요 (come)",
+            "보다 → 봐요 (see)"
+          ],
+          "exercises": [
+            {"type": "conjugate", "question": "\"마시다\"의 현재형은?", "answer": "마셔요"}
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "language": "ko",
+    "title": "중급 한국어",
+    "description": "일상 대화와 한국 문화를 더 깊이 배워요",
+    "level": "A2",
+    "order_index": 3,
+    "lessons": [
+      {
+        "title": "존댓말과 반말",
+        "type": "grammar",
+        "order_index": 1,
+        "content": {
+          "text": "한국어에는 공식적인 존댓말과 친밀한 반말이 있습니다.",
+          "examples": [
+            "존댓말：밥 먹었어요? (Have you eaten?)",
+            "반말：밥 먹었어? (Have you eaten? — casual)",
+            "높임말：드셨어요? (Have you eaten? — very polite)"
+          ],
+          "exercises": [
+            {"type": "choose", "question": "선생님께 어떻게 말해요?", "options": ["밥 먹었어?", "밥 먹었어요?", "밥 드셨어요?"], "answer": "밥 드셨어요?"}
+          ]
+        }
+      },
+      {
+        "title": "한국 문화 읽기",
+        "type": "reading",
+        "order_index": 2,
+        "content": {
+          "text": "한국의 음식 문화는 매우 다양합니다. 김치는 한국을 대표하는 발효 식품으로, 배추김치, 깍두기, 오이소박이 등 200가지가 넘는 종류가 있습니다. 한국 사람들은 식사 때 꼭 밥과 국, 여러 반찬을 함께 먹습니다.",
+          "vocabulary": ["발효 식품", "배추김치", "깍두기", "반찬"],
+          "comprehension": [
+            {"q": "김치의 종류가 몇 가지 이상 있어요?", "a": "200가지 이상이에요."}
+          ]
+        }
+      },
+      {
+        "title": "~고 싶다 (want to)",
+        "type": "grammar",
+        "order_index": 3,
+        "content": {
+          "text": "~고 싶다는 희망을 나타냅니다.",
+          "examples": [
+            "한국에 가고 싶어요. (I want to go to Korea.)",
+            "한국어를 배우고 싶어요. (I want to learn Korean.)",
+            "맛있는 걸 먹고 싶어요. (I want to eat something delicious.)"
+          ],
+          "exercises": [
+            {"type": "fill", "question": "서울에 가___ 싶어요.", "answer": "고"}
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "language": "ko",
+    "title": "상황별 한국어",
+    "description": "다양한 상황에서 활용하는 한국어",
+    "level": "A2",
+    "order_index": 4,
+    "lessons": [
+      {
+        "title": "쇼핑 대화",
+        "type": "reading",
+        "order_index": 1,
+        "content": {
+          "text": "손님: 이 옷 얼마예요?\n직원: 3만원이에요.\n손님: 좀 더 싸게 해 주실 수 있어요?\n직원: 2만 5천원에 드릴게요.\n손님: 좋아요, 이걸로 살게요.",
+          "vocabulary": ["얼마", "만원", "싸게", "드릴게요"],
+          "comprehension": [
+            {"q": "처음 가격이 얼마였어요?", "a": "3만원이었어요."}
+          ]
+        }
+      },
+      {
+        "title": "방향과 장소",
+        "type": "vocab",
+        "order_index": 2,
+        "content": {
+          "words": ["오른쪽", "왼쪽", "앞", "뒤", "위", "아래", "옆", "근처"],
+          "meanings": ["right", "left", "front", "back", "up/above", "down/below", "beside/next to", "nearby"],
+          "note": "방향 표현은 길을 찾을 때 매우 유용합니다.",
+          "exercises": [
+            {"type": "match", "items": [["오른쪽", "right"], ["왼쪽", "left"], ["앞", "front"]]}
+          ]
+        }
+      },
+      {
+        "title": "리스닝：날씨 예보",
+        "type": "listening",
+        "order_index": 3,
+        "content": {
+          "transcript": "오늘 서울의 날씨를 알려드리겠습니다. 낮 기온은 22도이며, 오후에는 구름이 많겠습니다. 내일은 비가 내릴 예정이니 우산을 준비하세요.",
+          "audio_text": "오늘 서울 날씨: 낮 22도, 오후 구름 많음, 내일 비.",
+          "questions": [
+            {"q": "오늘 낮 기온이 얼마예요?", "a": "22도예요."},
+            {"q": "내일 날씨가 어때요?", "a": "비가 내릴 예정이에요."}
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "language": "ko",
+    "title": "고급 한국어",
+    "description": "심화 문법과 한국 사회 이해",
+    "level": "B1",
+    "order_index": 5,
+    "lessons": [
+      {
+        "title": "연결어미 활용",
+        "type": "grammar",
+        "order_index": 1,
+        "content": {
+          "text": "연결어미는 두 절을 연결합니다.",
+          "examples": [
+            "~아서/어서：시간이 없어서 못 갔어요. (Because I had no time, I couldn't go.)",
+            "~지만：음식이 맛있지만 비싸요. (The food is delicious but expensive.)",
+            "~면：날씨가 좋으면 나가요. (If the weather is nice, I'll go out.)"
+          ],
+          "exercises": [
+            {"type": "fill", "question": "배가 고파___  밥을 먹었어요.", "answer": "서"}
+          ]
+        }
+      },
+      {
+        "title": "한국 사회와 교육",
+        "type": "reading",
+        "order_index": 2,
+        "content": {
+          "text": "한국의 교육열은 세계적으로 유명합니다. 많은 학생들이 학교 수업 외에도 학원에 다니며 공부합니다. 특히 대학 입학 시험인 수능은 매우 중요하게 여겨집니다. 이러한 교육 문화는 한국의 경제 발전에 기여했다는 평가도 있지만, 학생들의 스트레스 문제도 지적됩니다.",
+          "vocabulary": ["교육열", "학원", "수능", "스트레스"],
+          "comprehension": [
+            {"q": "수능은 무엇이에요?", "a": "대학 입학 시험이에요."}
+          ]
+        }
+      },
+      {
+        "title": "스피킹：의견 말하기",
+        "type": "speaking",
+        "order_index": 3,
+        "content": {
+          "topic": "한국어를 배우는 이유는 무엇인가요?",
+          "useful_phrases": [
+            "저는 ~때문에 한국어를 배워요. (I study Korean because of ~.)",
+            "~에 관심이 있어서요. (I'm interested in ~.)",
+            "제 생각에는 ~이/가 중요해요. (I think ~ is important.)"
+          ],
+          "practice_prompt": "2분 동안 자신이 한국어를 배우는 이유를 말해 보세요."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "language": "en",
+    "title": "English Foundations",
+    "description": "Master essential everyday English vocabulary",
+    "level": "A1",
+    "order_index": 1,
+    "lessons": [
+      {"title": "Greetings and Introductions", "type": "vocab", "order_index": 1, "content": {"words": ["hello", "goodbye", "please", "thank you", "my name is"], "grammar_note": "Use 'I am' to introduce yourself.", "exercises": [{"type": "match", "question": "Match greeting to response", "options": ["Hello", "Thank you", "Goodbye"]}]}},
+      {"title": "Numbers and Colors", "type": "vocab", "order_index": 2, "content": {"words": ["one", "two", "three", "red", "blue", "green"], "grammar_note": "Colors go before nouns: a red apple.", "exercises": []}},
+      {"title": "Basic Sentences", "type": "grammar", "order_index": 3, "content": {"text": "A sentence has a subject and a verb. 'I eat.' is a complete sentence.", "examples": ["I eat.", "She runs.", "They play."], "exercises": [{"type": "fill", "question": "Complete: ___ eat rice.", "answer": "I"}]}}
+    ]
+  },
+  {
+    "language": "en",
+    "title": "Daily Life English",
+    "description": "English for everyday situations",
+    "level": "A2",
+    "order_index": 2,
+    "lessons": [
+      {"title": "At the Restaurant", "type": "reading", "order_index": 1, "content": {"text": "Waiter: What would you like to order?\nCustomer: I would like a coffee and a sandwich, please.\nWaiter: Of course! Anything else?\nCustomer: No, thank you. That's all.", "vocabulary": ["order", "like", "sandwich", "else"], "comprehension": [{"q": "What does the customer want?", "a": "Coffee and a sandwich"}]}},
+      {"title": "Shopping Vocabulary", "type": "vocab", "order_index": 2, "content": {"words": ["buy", "sell", "price", "cheap", "expensive", "discount"], "exercises": []}},
+      {"title": "Present Continuous", "type": "grammar", "order_index": 3, "content": {"text": "Use Present Continuous for actions happening now: Subject + is/are + verb-ing", "examples": ["I am reading.", "She is working.", "They are playing."], "exercises": [{"type": "transform", "question": "Make continuous: I read.", "answer": "I am reading."}]}}
+    ]
+  },
+  {
+    "language": "en",
+    "title": "Intermediate English",
+    "description": "Build confidence with intermediate-level English",
+    "level": "B1",
+    "order_index": 3,
+    "lessons": [
+      {"title": "Talking About the Past", "type": "grammar", "order_index": 1, "content": {"text": "Simple Past is used for completed actions. Regular verbs add -ed. Irregular verbs must be memorized.", "examples": ["I worked yesterday.", "She went to Tokyo.", "They ate sushi."], "exercises": [{"type": "fill", "question": "Yesterday I ___ (go) to school.", "answer": "went"}]}},
+      {"title": "Travel and Tourism", "type": "reading", "order_index": 2, "content": {"text": "Traveling abroad can be an amazing experience. You get to see new places, meet different people, and try local food. It's important to plan your trip well.", "vocabulary": ["abroad", "experience", "local", "plan"], "comprehension": [{"q": "What do you see when traveling?", "a": "New places and different people"}]}},
+      {"title": "Listening: Weather Forecast", "type": "listening", "order_index": 3, "content": {"transcript": "Good morning! Today will be sunny with temperatures reaching 25 degrees Celsius. Tomorrow, expect some clouds in the morning but clear skies by afternoon.", "audio_text": "Good morning! Today will be sunny with temperatures reaching 25 degrees Celsius.", "questions": [{"q": "What is the temperature today?", "a": "25 degrees Celsius"}]}}
+    ]
+  },
+  {
+    "language": "en",
+    "title": "Advanced Communication",
+    "description": "Master complex English structures and vocabulary",
+    "level": "B2",
+    "order_index": 4,
+    "lessons": [
+      {"title": "Formal Writing", "type": "grammar", "order_index": 1, "content": {"text": "Formal writing avoids contractions, uses passive voice, and employs sophisticated vocabulary.", "examples": ["It has been decided that...", "The results demonstrate...", "One must consider..."], "exercises": [{"type": "rewrite", "question": "Make formal: I think we should try again.", "answer": "It is suggested that another attempt be made."}]}},
+      {"title": "Business English", "type": "vocab", "order_index": 2, "content": {"words": ["negotiate", "collaborate", "implement", "strategy", "revenue", "sustainable"], "exercises": []}},
+      {"title": "Speaking: Debate", "type": "speaking", "order_index": 3, "content": {"topic": "Technology improves our lives.", "useful_phrases": ["In my opinion...", "I believe that...", "On the other hand...", "To sum up..."], "practice_prompt": "Give a 1-minute speech on the topic."}}
+    ]
+  },
+  {
+    "language": "en",
+    "title": "American English Culture",
+    "description": "Understand American idioms, culture and slang",
+    "level": "B1",
+    "order_index": 5,
+    "lessons": [
+      {"title": "Common American Idioms", "type": "vocab", "order_index": 1, "content": {"words": ["break a leg", "hit the sack", "piece of cake", "under the weather", "bite the bullet"], "notes": "These are idioms — don't translate them literally!"}},
+      {"title": "Small Talk", "type": "reading", "order_index": 2, "content": {"text": "Americans often make small talk about weather, sports, or weekend plans. It's a way to be friendly without discussing personal topics.", "vocabulary": ["small talk", "friendly", "topic", "weekend"], "practice": "Practice asking about someone's weekend."}},
+      {"title": "Pronunciation Practice", "type": "speaking", "order_index": 3, "content": {"focus": "th sounds", "words": ["the", "that", "think", "three", "through"], "practice_prompt": "Record yourself saying: 'I think that three people are there.'"}}
+    ]
+  }
+]

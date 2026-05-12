@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+edge-tts
+openai-whisper
+python-multipart
+aiofiles
+python-dotenv
+slowapi
+
+# Testing
+pytest
+httpx
+pytest-asyncio

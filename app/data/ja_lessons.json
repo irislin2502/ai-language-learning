@@ -1,0 +1,62 @@
+[
+  {
+    "language": "ja",
+    "title": "日本語入門",
+    "description": "日本語の基礎を学ぼう",
+    "level": "N5",
+    "order_index": 1,
+    "lessons": [
+      {"title": "ひらがな入門", "type": "vocab", "order_index": 1, "content": {"characters": ["あ", "い", "う", "え", "お", "か", "き", "く", "け", "こ"], "note": "ひらがなは日本語の基本的な文字です。", "exercises": [{"type": "match", "items": [["あ", "a"], ["い", "i"], ["う", "u"]]}]}},
+      {"title": "自己紹介", "type": "grammar", "order_index": 2, "content": {"text": "自己紹介の基本パターン：〜は〜です。", "examples": ["私はジョンです。", "私は学生です。", "私はアメリカ人です。"], "exercises": [{"type": "fill", "question": "私___学生です。", "answer": "は"}]}},
+      {"title": "数字と時間", "type": "vocab", "order_index": 3, "content": {"words": ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"], "readings": ["いち", "に", "さん", "し", "ご", "ろく", "なな", "はち", "きゅう", "じゅう"], "note": "日本語の数字の読み方を覚えましょう。"}}
+    ]
+  },
+  {
+    "language": "ja",
+    "title": "日常生活の日本語",
+    "description": "日常でよく使う表現を学ぼう",
+    "level": "N5",
+    "order_index": 2,
+    "lessons": [
+      {"title": "食べ物と飲み物", "type": "vocab", "order_index": 1, "content": {"words": ["ごはん", "みそしる", "すし", "ラーメン", "お茶", "コーヒー"], "note": "日本の食文化は豊かです。"}},
+      {"title": "買い物の会話", "type": "reading", "order_index": 2, "content": {"text": "店員：いらっしゃいませ！\n客：このりんごはいくらですか？\n店員：100円です。\n客：じゃあ、三つください。\n店員：ありがとうございます。", "vocabulary": ["いらっしゃいませ", "いくら", "円", "ください"], "comprehension": [{"q": "りんごはいくらですか？", "a": "100円です"}]}},
+      {"title": "動詞の活用（現在形）", "type": "grammar", "order_index": 3, "content": {"text": "日本語の動詞はグループによって活用が異なります。", "examples": ["食べます（食べる）", "飲みます（飲む）", "見ます（見る）"], "exercises": [{"type": "conjugate", "question": "「行く」の丁寧形は？", "answer": "行きます"}]}}
+    ]
+  },
+  {
+    "language": "ja",
+    "title": "中級日本語",
+    "description": "N4レベルの文法と語彙",
+    "level": "N4",
+    "order_index": 3,
+    "lessons": [
+      {"title": "て形の使い方", "type": "grammar", "order_index": 1, "content": {"text": "て形は接続や進行中を表します。", "examples": ["食べて、寝ます。", "今、勉強しています。", "手を洗ってください。"], "exercises": [{"type": "transform", "question": "「読む」のて形は？", "answer": "読んで"}]}},
+      {"title": "日本の季節", "type": "reading", "order_index": 2, "content": {"text": "日本には四つの季節があります。春は桜が美しく、夏は暑いです。秋は紅葉が有名で、冬は雪が降る地域もあります。", "vocabulary": ["季節", "桜", "紅葉", "雪"], "comprehension": [{"q": "春は何が美しいですか？", "a": "桜です"}]}},
+      {"title": "リスニング：天気予報", "type": "listening", "order_index": 3, "content": {"transcript": "今日の天気は晴れです。気温は25度で、過ごしやすい一日になるでしょう。明日は雨が降る予報です。傘を忘れずに！", "audio_text": "今日の天気は晴れです。気温は25度です。", "questions": [{"q": "今日の気温は何度ですか？", "a": "25度です"}]}}
+    ]
+  },
+  {
+    "language": "ja",
+    "title": "上級日本語",
+    "description": "N3レベルの表現と文化",
+    "level": "N3",
+    "order_index": 4,
+    "lessons": [
+      {"title": "敬語入門", "type": "grammar", "order_index": 1, "content": {"text": "敬語は相手への敬意を表します。尊敬語・謙譲語・丁寧語の三種類があります。", "examples": ["いただきます（謙譲）", "おっしゃいます（尊敬）", "ございます（丁寧）"], "exercises": [{"type": "choose", "question": "先生が「言う」の尊敬語は？", "options": ["言います", "おっしゃいます", "申します"], "answer": "おっしゃいます"}]}},
+      {"title": "日本のビジネス文化", "type": "reading", "order_index": 2, "content": {"text": "日本のビジネス文化は独特です。名刺交換は重要な儀式であり、両手で渡し、相手の名刺を丁寧に扱います。また、時間厳守も非常に大切です。", "vocabulary": ["名刺", "儀式", "時間厳守", "丁寧"], "comprehension": [{"q": "名刺はどのように渡しますか？", "a": "両手で渡します"}]}},
+      {"title": "スピーキング：自分の意見", "type": "speaking", "order_index": 3, "content": {"topic": "テクノロジーは私たちの生活を良くしていますか？", "useful_phrases": ["私は〜と思います。", "〜という理由で〜です。", "一方では〜ですが、他方では〜です。"], "practice_prompt": "このトピックについて1分間話してみましょう。"}}
+    ]
+  },
+  {
+    "language": "ja",
+    "title": "日本文化と表現",
+    "description": "日本の文化的表現と習慣を学ぶ",
+    "level": "N4",
+    "order_index": 5,
+    "lessons": [
+      {"title": "あいさつとマナー", "type": "vocab", "order_index": 1, "content": {"expressions": ["おはようございます", "こんにちは", "こんばんは", "おやすみなさい", "ただいま", "おかえり"], "note": "状況によって使い分けることが大切です。"}},
+      {"title": "和食の文化", "type": "reading", "order_index": 2, "content": {"text": "和食はユネスコの無形文化遺産です。だし、旬の食材、発酵食品が特徴です。代表的な料理は寿司、天ぷら、うどんなどがあります。", "vocabulary": ["和食", "旬", "発酵", "代表的"], "comprehension": [{"q": "和食は何の遺産ですか？", "a": "ユネスコの無形文化遺産です"}]}},
+      {"title": "発音練習", "type": "speaking", "order_index": 3, "content": {"focus": "長音と短音の区別", "examples": ["おじさん vs おじいさん", "ゆき vs ゆうき"], "practice_prompt": "「おじいさんはゆうきがある。」を録音して練習しましょう。"}}
+    ]
+  }
+]
